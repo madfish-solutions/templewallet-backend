@@ -146,5 +146,14 @@ export const DAPPS_LIST: DappListItem[] = [
     logo: 'https://pbs.twimg.com/profile_images/1488781154392100864/8GbKpp-b_400x400.png',
     slug: 'teia',
     categories: [DappType.Marketplaces]
+  },
+  {
+    name: 'Bitpont',
+    dappUrl: 'https://www.bitpont.com/swap/ethereum/',
+    type: DappType.Exchanges,
+    logo: 'https://raw.githubusercontent.com/bitpont/bitpont/67ffb318d1cf04b863e111e4ad87877c8a51f34c/assets/ethereum/bitpont-logo.png',
+    slug: 'bitpont',
+    categories: [DappType.Exchanges, DappType.DeFi],
+    platforms: ['extension']
   }
 ];
